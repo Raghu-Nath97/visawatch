@@ -5,7 +5,7 @@ Reads public third-party reports, keeps state in state.json, and sends a
 Telegram message only for a fresh, new, qualifying report. It never touches
 the official visa portal and never books anything.
 """
-import html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone, date
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -24,8 +24,16 @@ MONRE = r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*"
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return r.read().decode("utf-8", "replace")
+    for attempt in (1, 2):                      # one retry for transient network errors
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError:
+            raise                               # the site answered; do not hammer it
+        except OSError:
+            if attempt == 2:
+                raise
+            time.sleep(4)
 
 
 def text_of(fragment):
@@ -107,49 +115,38 @@ def parse_slotwatch_channel(page, src_url="https://t.me/s/slotwatch"):
 
 
 # ---------- source 2: EarlyVisaSlots availability page ----------
-EV_EVENT = re.compile(r'"@type":\s*"Event",\s*"name":\s*"([^"]+)",\s*"startDate":\s*"(\d{4}-\d\d-\d\d)"', re.S)
-
-
-def early_checked_map(page, now):
-    """(city, date) -> time that row was last checked, from the visible cards."""
-    txt, out = text_of(page), {}
-    marks = list(re.finditer(r"(?i)Last checked:?\s+(\d{1,2})\s+" + MONRE + r",?\s*(\d{1,2}):(\d{2})\s*IST", txt))
-    for i, m in enumerate(marks):
-        c = datetime(now.astimezone(IST).year, MON[m.group(2).lower()], int(m.group(1)),
-                     int(m.group(3)), int(m.group(4)), tzinfo=IST)
-        if c - now > timedelta(days=2):
-            c = c.replace(year=c.year - 1)
-        block = txt[m.end(): marks[i + 1].start() if i + 1 < len(marks) else m.end() + 1500]
-        city = city_in(block[:200])
-        if not city:
+# Each card on the page reads: [section heading] / location / status / origin country /
+# destination country / "Available Dates:" / date + "N slots" pairs / "Last checked ..." / "Get Help".
+def parse_earlyvisaslots(page, now, src_url="https://www.earlyvisaslots.in/slot-availability"):
+    out, section = [], ""
+    year = now.astimezone(IST).year
+    for chunk in text_of(page).split("Get Help"):
+        lines = [l.strip() for l in chunk.split("\n") if l.strip()]
+        st = [i for i, l in enumerate(lines) if re.fullmatch(r"\W*(Available|Limited|Unavailable|Unknown)", l)]
+        if not st or st[-1] < 1:
             continue
-        for dm in re.finditer(r"(\d{1,2})\s+" + MONRE + r"\s+(\d{4})", block):
+        i = st[-1]
+        if i >= 2 and re.search(r"(?i)visa|interview|stamping|biometric|B-?1/B-?2", lines[i - 2]):
+            section = lines[i - 2]
+        place = lines[i - 1]
+        origin = lines[i + 1] if i + 1 < len(lines) else ""
+        dest = lines[i + 2] if i + 2 < len(lines) else ""
+        city, kind = city_in(place), kind_of(section)
+        if origin != "India" or dest != "United States" or not city or not kind or not is_b1b2(section):
+            continue
+        body = " ".join(lines[i:])
+        cm = re.search(r"Last checked:?\s+(\d{1,2})\s+" + MONRE + r"(?:\s+\d{4})?,?\s*(\d{1,2}):(\d{2})\s*IST", body)
+        seen = None
+        if cm:
+            seen = datetime(year, MON[cm.group(2).lower()], int(cm.group(1)), int(cm.group(3)), int(cm.group(4)), tzinfo=IST)
+            if seen - now > timedelta(days=2):
+                seen = seen.replace(year=year - 1)
+        for dm in re.finditer(r"(\d{1,2})\s+" + MONRE + r"\s+(\d{4})\s+[A-Za-z]{3}\s+(\d+)\s+slots?", body):
             d = mkdate(dm.group(1), dm.group(2), dm.group(3))
             if d:
-                k = (city, d.isoformat())
-                out[k] = max(out.get(k, c), c)
-    return out
-
-
-def parse_earlyvisaslots(page, now, src_url="https://www.earlyvisaslots.in/slot-availability"):
-    """Rows come from the page's structured data; a row is only usable for alerts
-    if the visible card gives its own 'Last checked' time (otherwise seen=None)."""
-    checked, out = early_checked_map(page, now), []
-    doc = html.unescape(page)
-    for m in EV_EVENT.finditer(doc):
-        name, day = m.group(1), m.group(2)
-        rest = doc[m.end(): m.end() + 900].split('"@type": "Event"')[0]
-        title, _, place = name.partition("\u2014")
-        if not place:
-            title, _, place = name.rpartition(" - ")
-        city, kind = city_in(place), kind_of(title)
-        if not city or not kind or not is_b1b2(title):
-            continue
-        sm = re.search(r'"description":\s*"(\d+)\s+slot', rest)
-        seen = checked.get((city, day))
-        out.append({"city": city, "kind": kind, "date": day, "seats": int(sm.group(1)) if sm else None,
-                    "seen": seen.isoformat(timespec="minutes") if seen else None,
-                    "source": "EarlyVisaSlots page", "url": src_url})
+                out.append({"city": city, "kind": kind, "date": d.isoformat(), "seats": int(dm.group(4)),
+                            "seen": seen.isoformat(timespec="minutes") if seen else None,
+                            "source": "EarlyVisaSlots page", "url": src_url})
     return out
 
 
