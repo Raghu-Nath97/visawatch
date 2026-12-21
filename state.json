@@ -1,8 +1,9 @@
 {
  "health": {
   "earlyvisaslots": {
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "ok": false
+   "ok": true,
+   "rows": 18,
+   "timed": 18
   },
   "slotwatch_tg": {
    "ok": true,
@@ -12,6 +13,86 @@
  },
  "last_run_hour": "2026-12-21T22+05:30",
  "seen": {
+  "Chennai|OFC|2027-01-09": {
+   "last_obs": "2026-12-21T14:43+05:30",
+   "notified": false,
+   "seats": 5
+  },
+  "Chennai|OFC|2027-02-03": {
+   "last_obs": "2026-12-21T14:43+05:30",
+   "notified": false,
+   "seats": 3
+  },
+  "Hyderabad|OFC|2027-01-04": {
+   "last_obs": "2026-12-21T14:43+05:30",
+   "notified": false,
+   "seats": 3
+  },
+  "Hyderabad|OFC|2027-01-16": {
+   "last_obs": "2026-12-21T14:43+05:30",
+   "notified": false,
+   "seats": 4
+  },
+  "Hyderabad|OFC|2027-01-28": {
+   "last_obs": "2026-12-21T14:43+05:30",
+   "notified": false,
+   "seats": 3
+  },
+  "Hyderabad|OFC|2027-02-02": {
+   "last_obs": "2026-12-21T14:43+05:30",
+   "notified": false,
+   "seats": 4
+  },
+  "Hyderabad|OFC|2027-02-03": {
+   "last_obs": "2026-12-21T19:31+05:30",
+   "notified": false,
+   "seats": 2
+  },
+  "Hyderabad|OFC|2027-02-09": {
+   "last_obs": "2026-12-21T14:43+05:30",
+   "notified": false,
+   "seats": 2
+  },
+  "Kolkata|CONSULAR|2027-02-17": {
+   "last_obs": "2026-12-21T19:31+05:30",
+   "notified": false,
+   "seats": 1
+  },
+  "Kolkata|OFC|2027-01-09": {
+   "last_obs": "2026-12-21T15:24+05:30",
+   "notified": false,
+   "seats": 4
+  },
+  "Kolkata|OFC|2027-01-19": {
+   "last_obs": "2026-12-21T15:24+05:30",
+   "notified": false,
+   "seats": 2
+  },
+  "Kolkata|OFC|2027-01-29": {
+   "last_obs": "2026-12-21T15:24+05:30",
+   "notified": false,
+   "seats": 1
+  },
+  "Mumbai|OFC|2027-01-14": {
+   "last_obs": "2026-12-21T19:31+05:30",
+   "notified": false,
+   "seats": 1
+  },
+  "Mumbai|OFC|2027-01-15": {
+   "last_obs": "2026-12-21T19:31+05:30",
+   "notified": false,
+   "seats": 1
+  },
+  "Mumbai|OFC|2027-01-16": {
+   "last_obs": "2026-12-21T19:31+05:30",
+   "notified": false,
+   "seats": 1
+  },
+  "Mumbai|OFC|2027-02-18": {
+   "last_obs": "2026-12-21T14:43+05:30",
+   "notified": false,
+   "seats": 1
+  },
   "New Delhi|OFC|2026-12-27": {
    "last_obs": "2026-12-21T18:01+05:30",
    "notified": false,
@@ -21,6 +102,16 @@
    "last_obs": "2026-12-21T17:01+05:30",
    "notified": false,
    "seats": null
+  },
+  "New Delhi|OFC|2027-02-09": {
+   "last_obs": "2026-12-21T04:00+05:30",
+   "notified": false,
+   "seats": 1
+  },
+  "New Delhi|OFC|2027-03-12": {
+   "last_obs": "2026-12-21T04:00+05:30",
+   "notified": false,
+   "seats": 1
   }
  }
 }

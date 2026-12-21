@@ -761,4 +761,3729 @@
  },
  "organizer": {
  "@type": "Organization",
- "name": "Early Vis
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "5 slot(s) visible for National Visa (stay of more than 90 days): Student Visa at Chennai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "National Visa (stay of more than 90 days): Student Visa Appointment Slot — Chennai",
+ "startDate": "2027-02-15",
+ "endDate": "2027-02-15",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "2 slot(s) visible for National Visa (stay of more than 90 days): Student Visa at Chennai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "National Visa (stay of more than 90 days): Student Visa Appointment Slot — Chennai",
+ "startDate": "2027-02-16",
+ "endDate": "2027-02-16",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "4 slot(s) visible for National Visa (stay of more than 90 days): Student Visa at Chennai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "Tourist Visa Appointment Slot — Toronto",
+ "startDate": "2027-03-17",
+ "endDate": "2027-03-17",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Toronto"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "1 slot(s) visible for Tourist Visa at Toronto",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "Tourist Visa Appointment Slot — Toronto",
+ "startDate": "2027-03-20",
+ "endDate": "2027-03-20",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Toronto"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "2 slot(s) visible for Tourist Visa at Toronto",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "Tourist Visa Appointment Slot — Toronto",
+ "startDate": "2027-04-09",
+ "endDate": "2027-04-09",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Toronto"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "1 slot(s) visible for Tourist Visa at Toronto",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "H1B Stamping Appointment Slot — Chennai VAC",
+ "startDate": "2027-04-17",
+ "endDate": "2027-04-17",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai VAC"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "1 slot(s) visible for H1B Stamping at Chennai VAC",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "H1B Stamping Appointment Slot — New Delhi",
+ "startDate": "2027-04-01",
+ "endDate": "2027-04-01",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "New Delhi"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "1 slot(s) visible for H1B Stamping at New Delhi",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "H1B Stamping Appointment Slot — New Delhi",
+ "startDate": "2027-04-12",
+ "endDate": "2027-04-12",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "New Delhi"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "3 slot(s) visible for H1B Stamping at New Delhi",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "H1B Stamping Appointment Slot — Chennai",
+ "startDate": "2027-05-03",
+ "endDate": "2027-05-03",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "1 slot(s) visible for H1B Stamping at Chennai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "H1B Stamping Appointment Slot — Chennai",
+ "startDate": "2027-05-14",
+ "endDate": "2027-05-14",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "2 slot(s) visible for H1B Stamping at Chennai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "H1B Stamping Appointment Slot — Mumbai",
+ "startDate": "2027-01-28",
+ "endDate": "2027-01-28",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Mumbai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "5 slot(s) visible for H1B Stamping at Mumbai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "L1 Visa Appointment Slot — Chennai VAC",
+ "startDate": "2027-01-05",
+ "endDate": "2027-01-05",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai VAC"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "9 slot(s) visible for L1 Visa at Chennai VAC",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "L1 Visa Appointment Slot — Chennai VAC",
+ "startDate": "2027-01-25",
+ "endDate": "2027-01-25",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai VAC"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "9 slot(s) visible for L1 Visa at Chennai VAC",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "L1 Visa Appointment Slot — Chennai VAC",
+ "startDate": "2027-02-02",
+ "endDate": "2027-02-02",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai VAC"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "9 slot(s) visible for L1 Visa at Chennai VAC",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "L1 Visa Appointment Slot — Chennai VAC",
+ "startDate": "2027-02-09",
+ "endDate": "2027-02-09",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai VAC"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "7 slot(s) visible for L1 Visa at Chennai VAC",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "L1 Visa Appointment Slot — Chennai VAC",
+ "startDate": "2027-02-17",
+ "endDate": "2027-02-17",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai VAC"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "6 slot(s) visible for L1 Visa at Chennai VAC",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "L1 Visa Appointment Slot — Chennai VAC",
+ "startDate": "2027-02-19",
+ "endDate": "2027-02-19",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai VAC"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "8 slot(s) visible for L1 Visa at Chennai VAC",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — New Delhi",
+ "startDate": "2027-01-25",
+ "endDate": "2027-01-25",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "New Delhi"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "4 slot(s) visible for F1 Student (Interview) at New Delhi",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — New Delhi",
+ "startDate": "2027-02-03",
+ "endDate": "2027-02-03",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "New Delhi"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "3 slot(s) visible for F1 Student (Interview) at New Delhi",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — New Delhi",
+ "startDate": "2027-02-13",
+ "endDate": "2027-02-13",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "New Delhi"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "2 slot(s) visible for F1 Student (Interview) at New Delhi",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — New Delhi",
+ "startDate": "2027-02-18",
+ "endDate": "2027-02-18",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "New Delhi"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "5 slot(s) visible for F1 Student (Interview) at New Delhi",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — New Delhi",
+ "startDate": "2027-02-19",
+ "endDate": "2027-02-19",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "New Delhi"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "3 slot(s) visible for F1 Student (Interview) at New Delhi",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Mumbai",
+ "startDate": "2027-02-18",
+ "endDate": "2027-02-18",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Mumbai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "5 slot(s) visible for F1 Student (Interview) at Mumbai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Mumbai",
+ "startDate": "2027-03-03",
+ "endDate": "2027-03-03",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Mumbai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "5 slot(s) visible for F1 Student (Interview) at Mumbai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Chennai",
+ "startDate": "2027-01-15",
+ "endDate": "2027-01-15",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "1 slot(s) visible for F1 Student (Interview) at Chennai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Chennai",
+ "startDate": "2027-01-18",
+ "endDate": "2027-01-18",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "4 slot(s) visible for F1 Student (Interview) at Chennai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Chennai",
+ "startDate": "2027-01-22",
+ "endDate": "2027-01-22",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "5 slot(s) visible for F1 Student (Interview) at Chennai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Chennai",
+ "startDate": "2027-02-06",
+ "endDate": "2027-02-06",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "5 slot(s) visible for F1 Student (Interview) at Chennai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Chennai",
+ "startDate": "2027-02-10",
+ "endDate": "2027-02-10",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Chennai"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "1 slot(s) visible for F1 Student (Interview) at Chennai",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Hyderabad",
+ "startDate": "2027-02-08",
+ "endDate": "2027-02-08",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Hyderabad"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "4 slot(s) visible for F1 Student (Interview) at Hyderabad",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Hyderabad",
+ "startDate": "2027-02-09",
+ "endDate": "2027-02-09",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Hyderabad"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "4 slot(s) visible for F1 Student (Interview) at Hyderabad",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Hyderabad",
+ "startDate": "2027-02-17",
+ "endDate": "2027-02-17",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Hyderabad"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "5 slot(s) visible for F1 Student (Interview) at Hyderabad",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Hyderabad",
+ "startDate": "2027-02-25",
+ "endDate": "2027-02-25",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Hyderabad"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "2 slot(s) visible for F1 Student (Interview) at Hyderabad",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Hyderabad",
+ "startDate": "2027-03-13",
+ "endDate": "2027-03-13",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Hyderabad"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "1 slot(s) visible for F1 Student (Interview) at Hyderabad",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Kolkata",
+ "startDate": "2027-04-22",
+ "endDate": "2027-04-22",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Kolkata"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "3 slot(s) visible for F1 Student (Interview) at Kolkata",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Kolkata",
+ "startDate": "2027-04-23",
+ "endDate": "2027-04-23",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Kolkata"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "2 slot(s) visible for F1 Student (Interview) at Kolkata",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ },
+ {
+ "@type": "Event",
+ "name": "F1 Student (Interview) Appointment Slot — Kolkata",
+ "startDate": "2027-04-27",
+ "endDate": "2027-04-27",
+ "eventStatus": "https://schema.org/EventScheduled",
+ "location": {
+ "@type": "Place",
+ "name": "Kolkata"
+ },
+ "organizer": {
+ "@type": "Organization",
+ "name": "Early Visa Slots",
+ "url": "https://www.earlyvisaslots.in"
+ },
+ "description": "4 slot(s) visible for F1 Student (Interview) at Kolkata",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "INR",
+ "availability": "https://schema.org/InStock"
+ },
+ "url": "https://www.earlyvisaslots.in/slot-availability"
+ }
+ ]
+}
+ 
+ 
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+ {
+ "@type": "Question",
+ "name": "Are visa appointment slots available right now?",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "Check our live slot availability board for real-time updates on visa appointment slots across all major Indian cities."
+ }
+ },
+ {
+ "@type": "Question",
+ "name": "How do I book a visa appointment slots slot?",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "Contact Early Visa Slots via WhatsApp or phone. Our team monitors slots 24/7 and books as soon as one opens."
+ }
+ },
+ {
+ "@type": "Question",
+ "name": "How quickly can I get a visa appointment slots?",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "With our service, many clients secure appointments within 24–72 hours depending on availability."
+ }
+ },
+ {
+ "@type": "Question",
+ "name": "Which cities are covered for visa appointment slots?",
+ "acceptedAnswer": {
+ "@type": "Answer",
+ "text": "We track slots across New Delhi, Mumbai, Chennai, Hyderabad, Kolkata, Bangalore, Ahmedabad and Pune."
+ }
+ }
+ ]
+}
+ 
+ 
+{"@context":"https://schema.org","@type":"Organization","@id":"https://www.earlyvisaslots.in/#organization","name":"Early Visa Slots","alternateName":"EarlyVisaSlots","url":"https://www.earlyvisaslots.in/","logo":{"@type":"ImageObject","@id":"https://www.earlyvisaslots.in/#logo","url":"https://www.earlyvisaslots.in/favicon-512x512.png","contentUrl":"https://www.earlyvisaslots.in/favicon-512x512.png","width":512,"height":512},"image":{"@id":"https://www.earlyvisaslots.in/#logo"},"description":"Get the earliest US, Schengen, UK & Canada visa appointment slots in India. Live slot updates, 24/7 monitoring. No advance payment – pay after booking.","telephone":"+919219540635","email":"team@earlyvisaslots.in","areaServed":{"@type":"Country","name":"India"},"contactPoint":[{"@type":"ContactPoint","telephone":"+919219540635","contactType":"customer service","areaServed":"IN","availableLanguage":["English","Hindi"]}],"sameAs":["https://www.youtube.com/@earlyvisaslots","https://www.youtube.com/@earlyvisaslots","https://www.youtube.com/@earlyvisaslots","https://www.youtube.com/@earlyvisaslots","https://www.youtube.com/@earlyvisaslots"]}
+ 
+ 
+{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://www.earlyvisaslots.in/#localbusiness","name":"Early Visa Slots","logo":"https://www.earlyvisaslots.in/favicon-512x512.png","url":"https://www.earlyvisaslots.in","telephone":"+919219540635","email":"team@earlyvisaslots.in","description":"Get the earliest US, Schengen, UK & Canada visa appointment slots in India. Live slot updates, 24/7 monitoring. No advance payment – pay after booking.","image":"https://www.earlyvisaslots.in/public/assets/images/og-default.jpg","address":{"@type":"PostalAddress","streetAddress":"112 Jaitpur, Badarpur","addressLocality":"New Delhi","addressRegion":"Delhi","addressCountry":"IN"},"openingHours":"Mo-Su 00:00-23:59","priceRange":"$$"}
+ 
+ 
+{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.earlyvisaslots.in/#website","name":"Early Visa Slots","alternateName":"EarlyVisaSlots","url":"https://www.earlyvisaslots.in/","inLanguage":"en-IN","publisher":{"@id":"https://www.earlyvisaslots.in/#organization"}}
+ 
+ 
+{"@context":"https://schema.org","@graph":[{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-1","name":"Home","url":"https://www.earlyvisaslots.in/"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-2","name":"Services","url":"https://www.earlyvisaslots.in/services"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-3","name":"US Visa Appointment","url":"https://www.earlyvisaslots.in/services/us-visa-appointment-appointment"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-4","name":"US Visa (DS 160 Application Filling) Assistance","url":"https://www.earlyvisaslots.in/services/us-visa-ds-160-application-filling-assistance-appointment"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-5","name":"UK Visa","url":"https://www.earlyvisaslots.in/services/uk-visa"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-6","name":"Canada Visa","url":"https://www.earlyvisaslots.in/services/canada-visa"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-7","name":"Schengen Visa","url":"https://www.earlyvisaslots.in/services/schengen-visa"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-8","name":"About Us","url":"https://www.earlyvisaslots.in/about-us"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-9","name":"Blog","url":"https://www.earlyvisaslots.in/blog"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-10","name":"Slot Availability","url":"https://www.earlyvisaslots.in/slot-availability"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-11","name":"Australia → United States Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/australia-to-united-states"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-12","name":"Canada → United States Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/canada-to-united-states"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-13","name":"Canada → USA Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/canada-to-usa"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-14","name":"India → Germany Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/india-to-germany"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-15","name":"India → United States Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/india-to-united-states"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-16","name":"UAE → United States Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/uae-to-united-states"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-17","name":"B1/B2 Interview (Consular) Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/b1-b2-interview-consular"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-18","name":"B1/B2 Visitor (OFC / Biometric) Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/b1-b2-visitor-ofc-biometric"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-19","name":"F1 Student (Interview) Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/f1-student-interview"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-20","name":"H1B Stamping Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/h1b-stamping"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-21","name":"L1 Visa Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/l1-visa"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-22","name":"National Visa (stay of more than 90 days): Student Visa Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/national-visa-stay-of-more-than-90-days-student-visa"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-23","name":"Tourist Visa Visa Slots","url":"https://www.earlyvisaslots.in/visa-slots/tourist-visa"},{"@type":"SiteNavigationElement","@id":"https://www.earlyvisaslots.in/#nav-24","name":"Contact","url":"https://www.earlyvisaslots.in/contact"}]}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ @font-face{font-family:'Sora';font-style:normal;font-weight:100 800;font-display:swap;src:url(/public/assets/fonts/sora-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+ @font-face{font-family:'Nunito Sans';font-style:normal;font-weight:400;font-display:swap;src:url(/public/assets/fonts/nunito-sans-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+ @font-face{font-family:'Nunito Sans';font-style:normal;font-weight:600;font-display:swap;src:url(/public/assets/fonts/nunito-sans-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+ @font-face{font-family:'Nunito Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/public/assets/fonts/nunito-sans-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ :root{--primary:#0f443f}
+ 
+
+
+Skip to main content
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ Visa Appointment Assistance —
+ +919219540635
+ 
+
+ 
+ WhatsApp Us
+ 
+ 
+
+ 
+
+ 
+
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+
+
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ Early Visa Slots
+
+ 
+ 
+ 
+ 
+
+
+ so children are valid -->
+ 
+ 
+ Home
+ 
+
+
+ 
+ 
+ Services
+ 
+ 
+ 
+ All Services
+
+ 
+ US Visa Appointment 
+
+ 
+ US Visa (DS 160 Application Filling) Assistance 
+
+ 
+ UK Visa 
+
+ 
+ Canada Visa 
+
+ 
+ Schengen Visa 
+
+ 
+ 
+
+ 
+ 
+ About Us 
+
+ 
+ 
+ Blog
+ 
+
+
+ 
+ Shop
+ 
+
+ 
+ 
+ 
+ Slot Availability
+ 
+ 
+ 
+ 
+ All Slots
+ 
+
+ By Country
+
+ 
+ Australia → United States 
+
+ 
+ Canada → United States 
+
+ 
+ Canada → USA 
+
+ 
+ India → Germany 
+
+ 
+ India → United States 
+
+ 
+ UAE → United States 
+
+ By Visa Type
+
+ 
+ B1/B2 Interview (Consular) 
+
+ 
+ B1/B2 Visitor (OFC / Biometric) 
+
+ 
+ F1 Student (Interview) 
+
+ 
+ H1B Stamping 
+
+ 
+ L1 Visa 
+
+ 
+ National Visa (stay of more than 90 days): Student Visa 
+
+ 
+ Tourist Visa 
+
+ 
+ 
+
+ 
+ 
+ 
+ Resources
+ 
+ 
+ 
+ All Free Resources
+
+ Free Downloads
+
+ Telegram Alert Samples
+
+ Checklists & Interview Q&A
+
+ 
+ 🇺🇸
+ US B1/B2 Visitor Visa 
+
+ 
+ 🇺🇸
+ US F-1 Student Visa 
+
+ 
+ 🇺🇸
+ US H-1B Visa Stamping 
+
+ 
+ 🇺🇸
+ US Visa Dropbox (Interview Waiver) 
+
+ 
+ 🇪🇺
+ Schengen Tourist Visa 
+
+ 
+ 🇪🇺
+ Schengen Business Visa 
+
+ 
+ 🇬🇧
+ UK Standard Visitor Visa 
+
+ 
+ 🇬🇧
+ UK Student Visa 
+
+ 
+ 🇨🇦
+ Canada Visitor Visa (TRV) 
+
+ 
+ 🇨🇦
+ Canada Study Permit 
+
+ 
+ 
+
+ 
+ 
+ Contact
+ 
+
+ 
+
+ 
+ 
+ 
+ Call Now
+ 
+ 
+ Book Appointment
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+
+
+
+ 🔴 LIVE UPDATES:
+
+ 
+ 
+ 
+ US B1/B2 Visa appointments now available in Delhi - Book your slot today! 
+ Call Now →
+ 
+ 
+
+ 
+ Schengen Visa slots open for Tier-1 European countries - Limited availability 
+ WhatsApp Us →
+ 
+ 
+
+ 
+ Emergency US Visa appointment assistance available 24/7 - Contact us now 
+ Contact Us →
+ 
+ 
+
+ 
+ 🎉 Successfully processed 6000+ US & Schengen visa appointments - Trusted service 
+ Read More →
+ 
+ 
+
+ 
+ US B1/B2 Visa appointments now available in Delhi - Book your slot today! 
+ Call Now →
+ 
+ 
+
+ 
+ Schengen Visa slots open for Tier-1 European countries - Limited availability 
+ WhatsApp Us →
+ 
+ 
+
+ 
+ Emergency US Visa appointment assistance available 24/7 - Contact us now 
+ Contact Us →
+ 
+ 
+
+ 
+ 🎉 Successfully processed 6000+ US & Schengen visa appointments - Trusted service 
+ Read More →
+ 
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+ 
+ 
+ Chat on WhatsApp
+
+ 
+ 
+ 
+ Call Us Now
+
+ 
+
+
+
+
+
+
+ 
+ Home
+
+US Visa Slot Availability
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+ Latest
+ 
+
+ 
+ US Visa Slot Availability 
+
+ 
+ Latest slot dates for US Embassy and OFC locations in India, each showing when it was last checked by our team. 
+
+ 
+
+
+ 
+ 
+ 
+ 
+ Last checked: 21 Dec 2026, 19:31 IST
+ · 3 hr ago
+
+ 
+
+ 
+ 
+ Auto-refreshes in 60s
+ · 
+ Refresh now
+ 
+
+ 
+
+
+ 
+ 
+ All
+ 
+ B1/B2 Interview (Consular) 
+ 
+ B1/B2 Visitor (OFC / Biometric) 
+ 
+ National Visa (stay of more than 90 days): Student Visa 
+ 
+ Tourist Visa 
+ 
+ H1B Stamping 
+ 
+ L1 Visa 
+ 
+ F1 Student (Interview) 
+ 
+
+ 
+ 
+ 
+ 
+ Available
+
+ 
+ Limited
+
+ 
+ Unavailable
+
+ 
+ Unknown
+
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ B1/B2 Interview (Consular) 
+
+ 
+ 
+ 
+ 
+ 
+ Abu Dhabi 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ UAE 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 05 Feb 2027 Fri
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+ 
+ 17 Feb 2027 Wed
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+ 
+ 06 Mar 2027 Sat
+
+ 
+
+ 2 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 19:31 IST (3 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Kolkata 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 17 Feb 2027 Wed
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 14:21 IST (8 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ B1/B2 Visitor (OFC / Biometric) 
+
+ 
+ 
+ 
+ 
+ 
+ Melbourne 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ Australia 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 14 Apr 2027 Wed
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 19:31 IST (3 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Mumbai VAC 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 14 Jan 2027 Thu
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+ 
+ 15 Jan 2027 Fri
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+ 
+ 16 Jan 2027 Sat
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 15:03 IST (7 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Sydney 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ Australia 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 12 Feb 2027 Fri
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+ 
+ 19 Mar 2027 Fri
+
+ 
+
+ 2 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 19:10 IST (3 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Vancouver 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ Canada 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 10 Mar 2027 Wed
+
+ 
+
+ 3 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 19:31 IST (3 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Hyderabad VAC 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 03 Feb 2027 Wed
+
+ 
+
+ 2 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 15:24 IST (7 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Kolkata VAC 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 09 Jan 2027 Sat
+
+ 
+
+ 4 slots
+
+ 
+
+ 
+ 
+ 19 Jan 2027 Tue
+
+ 
+
+ 2 slots
+
+ 
+
+ 
+ 
+ 29 Jan 2027 Fri
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 04:00 IST (18 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ New Delhi VAC 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 09 Feb 2027 Tue
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+ 
+ 12 Mar 2027 Fri
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 14:43 IST (8 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Mumbai 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 18 Feb 2027 Thu
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 14:43 IST (8 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Chennai 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 09 Jan 2027 Sat
+
+ 
+
+ 5 slots
+
+ 
+
+ 
+ 
+ 03 Feb 2027 Wed
+
+ 
+
+ 3 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 14:43 IST (8 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Hyderabad VAC 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 04 Jan 2027 Mon
+
+ 
+
+ 3 slots
+
+ 
+
+ 
+ 
+ 16 Jan 2027 Sat
+
+ 
+
+ 4 slots
+
+ 
+
+ 
+ 
+ 28 Jan 2027 Thu
+
+ 
+
+ 3 slots
+
+ 
+
+ 
+ 
+ 02 Feb 2027 Tue
+
+ 
+
+ 4 slots
+
+ 
+
+ 
+ 
+ 09 Feb 2027 Tue
+
+ 
+
+ 2 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 14:43 IST (8 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ National Visa (stay of more than 90 days): Student Visa 
+
+ 
+ 
+ 
+ 
+ 
+ Chennai 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ Germany 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 20 Jan 2027 Wed
+
+ 
+
+ 3 slots
+
+ 
+
+ 
+ 
+ 28 Jan 2027 Thu
+
+ 
+
+ 5 slots
+
+ 
+
+ 
+ 
+ 29 Jan 2027 Fri
+
+ 
+
+ 4 slots
+
+ 
+
+ 
+ 
+ 09 Feb 2027 Tue
+
+ 
+
+ 5 slots
+
+ 
+
+ 
+ 
+ 15 Feb 2027 Mon
+
+ 
+
+ 2 slots
+
+ 
+
+ 
+ 
+ 16 Feb 2027 Tue
+
+ 
+
+ 4 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 15:24 IST (7 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ Tourist Visa 
+
+ 
+ 
+ 
+ 
+ 
+ Toronto 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ Canada 
+ USA 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 17 Mar 2027 Wed
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+ 
+ 20 Mar 2027 Sat
+
+ 
+
+ 2 slots
+
+ 
+
+ 
+ 
+ 09 Apr 2027 Fri
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 15:24 IST (7 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ H1B Stamping 
+
+ 
+ 
+ 
+ 
+ 
+ Chennai VAC 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 17 Apr 2027 Sat
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 15:24 IST (7 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ New Delhi 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 01 Apr 2027 Thu
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+ 
+ 12 Apr 2027 Mon
+
+ 
+
+ 3 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 04:00 IST (18 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Chennai 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 03 May 2027 Mon
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+ 
+ 14 May 2027 Fri
+
+ 
+
+ 2 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 08:16 IST (14 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Mumbai 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 28 Jan 2027 Thu
+
+ 
+
+ 5 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 04:00 IST (18 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ L1 Visa 
+
+ 
+ 
+ 
+ 
+ 
+ Chennai VAC 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 05 Jan 2027 Tue
+
+ 
+
+ 9 slots
+
+ 
+
+ 
+ 
+ 25 Jan 2027 Mon
+
+ 
+
+ 9 slots
+
+ 
+
+ 
+ 
+ 02 Feb 2027 Tue
+
+ 
+
+ 9 slots
+
+ 
+
+ 
+ 
+ 09 Feb 2027 Tue
+
+ 
+
+ 7 slots
+
+ 
+
+ 
+ 
+ 17 Feb 2027 Wed
+
+ 
+
+ 6 slots
+
+ 
+
+ 
+ 
+ 19 Feb 2027 Fri
+
+ 
+
+ 8 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 04:00 IST (18 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ F1 Student (Interview) 
+
+ 
+ 
+ 
+ 
+ 
+ New Delhi 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 25 Jan 2027 Mon
+
+ 
+
+ 4 slots
+
+ 
+
+ 
+ 
+ 03 Feb 2027 Wed
+
+ 
+
+ 3 slots
+
+ 
+
+ 
+ 
+ 13 Feb 2027 Sat
+
+ 
+
+ 2 slots
+
+ 
+
+ 
+ 
+ 18 Feb 2027 Thu
+
+ 
+
+ 5 slots
+
+ 
+
+ 
+ 
+ 19 Feb 2027 Fri
+
+ 
+
+ 3 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 04:00 IST (18 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Mumbai 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 18 Feb 2027 Thu
+
+ 
+
+ 5 slots
+
+ 
+
+ 
+ 
+ 03 Mar 2027 Wed
+
+ 
+
+ 5 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 04:00 IST (18 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Chennai 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 15 Jan 2027 Fri
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+ 
+ 18 Jan 2027 Mon
+
+ 
+
+ 4 slots
+
+ 
+
+ 
+ 
+ 22 Jan 2027 Fri
+
+ 
+
+ 5 slots
+
+ 
+
+ 
+ 
+ 06 Feb 2027 Sat
+
+ 
+
+ 5 slots
+
+ 
+
+ 
+ 
+ 10 Feb 2027 Wed
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 04:00 IST (18 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Hyderabad 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 08 Feb 2027 Mon
+
+ 
+
+ 4 slots
+
+ 
+
+ 
+ 
+ 09 Feb 2027 Tue
+
+ 
+
+ 4 slots
+
+ 
+
+ 
+ 
+ 17 Feb 2027 Wed
+
+ 
+
+ 5 slots
+
+ 
+
+ 
+ 
+ 25 Feb 2027 Thu
+
+ 
+
+ 2 slots
+
+ 
+
+ 
+ 
+ 13 Mar 2027 Sat
+
+ 
+
+ 1 slot
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 04:00 IST (18 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ Kolkata 
+
+ 
+ ✅ Available 
+
+ 
+
+
+ 
+ 
+ India 
+ United States 
+
+ 
+ 
+ 
+ 
+ Available Dates:
+ 
+
+ 
+ 
+ 22 Apr 2027 Thu
+
+ 
+
+ 3 slots
+
+ 
+
+ 
+ 
+ 23 Apr 2027 Fri
+
+ 
+
+ 2 slots
+
+ 
+
+ 
+ 
+ 27 Apr 2027 Tue
+
+ 
+
+ 4 slots
+
+ 
+
+ 
+
+ 
+ 
+
+
+ 
+ 
+ Last checked 21 Dec, 04:00 IST (18 hr ago)
+
+ 
+ 
+ Get Help 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+ 
+ Dates shown are indicative and can change within minutes. “Last checked” is when our team last reviewed that location;
+ it is not a live feed from the embassy system. Contact us and we will confirm the current date for you.
+ We are an independent assistance service, not affiliated with any embassy, consulate or government.
+ 
+
+
+ 
+
+
+
+
+/* ── Live Slot Board Styles ─────────────────────────────── */
+.slot-board { background: var(--bg, #f8fafc); }
+.slot-board.section--alt { background: var(--bg-alt, #f1f5f9); }
+
+.live-dot {
+ display:inline-block;width:8px;height:8px;border-radius:50%;
+ background:#ef4444;margin-right:4px;
+ animation: pulse-dot 1.5s ease-in-out infinite;
+}
+@keyframes pulse-dot {
+ 0%,100%{ opacity:1; transform:scale(1); }
+ 50% { opacity:.5; transform:scale(1.4); }
+}
+
+/* Meta bar */
+.slot-meta {
+ display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+ gap:.5rem;margin-bottom:1rem;font-size:.82rem;color:var(--text-muted);
+ background:#fff;border:1px solid var(--border,#e2e8f0);
+ border-radius:var(--radius-lg,10px);padding:.6rem 1rem;
+}
+.btn-link-inline {
+ background:none;border:none;color:var(--primary,#0f443f);
+ cursor:pointer;font-size:.82rem;text-decoration:underline;padding:0;
+}
+
+/* Filter tabs */
+.slot-tabs {
+ display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem;
+}
+.slot-tab {
+ padding:.35rem .9rem;border-radius:20px;border:1px solid var(--border,#e2e8f0);
+ background:#fff;color:var(--text-muted);cursor:pointer;font-size:.8rem;font-weight:500;
+ transition:all .15s;
+}
+.slot-tab.active, .slot-tab:hover {
+ background:var(--primary,#0f443f);color:#fff;border-color:var(--primary,#0f443f);
+}
+
+/* Legend */
+.slot-legend {
+ display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.2rem;font-size:.78rem;color:var(--text-muted);
+}
+.legend-item { display:flex;align-items:center;gap:.35rem; }
+.dot { width:10px;height:10px;border-radius:50%;display:inline-block; }
+.dot-available { background:#22c55e; }
+.dot-limited { background:#f59e0b; }
+.dot-unavailable { background:#ef4444; }
+.dot-unknown { background:#94a3b8; }
+
+/* Grid */
+.slot-grid { display:flex;flex-direction:column;gap:1.5rem; }
+
+.slot-group-title {
+ font-size:.95rem;font-weight:700;color:var(--text,#1e293b);
+ margin-bottom:.75rem;display:flex;align-items:center;gap:.5rem;
+ padding-bottom:.5rem;border-bottom:2px solid var(--primary,#0f443f);
+}
+
+.slot-cards {
+ display:grid;
+ grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+ gap:.75rem;
+}
+
+/* Cards */
+.slot-card {
+ background:#fff;border:1.5px solid var(--border,#e2e8f0);
+ border-radius:var(--radius-lg,10px);overflow:hidden;
+ display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s;
+}
+.slot-card:hover { transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,.08); }
+
+.slot-card.slot-available { border-top:3px solid #22c55e; }
+.slot-card.slot-limited { border-top:3px solid #f59e0b; }
+.slot-card.slot-unavailable { border-top:3px solid #ef4444; }
+.slot-card.slot-unknown { border-top:3px solid #94a3b8; }
+
+.slot-card-header {
+ display:flex;align-items:center;justify-content:space-between;
+ padding:.6rem .75rem;gap:.4rem;border-bottom:1px solid var(--border,#e2e8f0);
+ background:var(--bg-alt,#f8fafc);
+}
+.slot-location { font-weight:600;font-size:.82rem;display:flex;align-items:center;gap:.3rem; }
+
+.slot-status-badge {
+ font-size:.7rem;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap;
+}
+.slot-available .slot-status-badge { background:rgba(34,197,94,.15);color:#166534; }
+.slot-limited .slot-status-badge { background:rgba(245,158,11,.15);color:#92400e; }
+.slot-unavailable .slot-status-badge { background:rgba(239,68,68,.15);color:#991b1b; }
+.slot-unknown .slot-status-badge { background:rgba(148,163,184,.15);color:#475569; }
+
+.slot-card-body { padding:.65rem .75rem;flex:1;display:flex;flex-direction:column;gap:.35rem; }
+.slot-route { font-size:.75rem;color:var(--text-muted);display:flex;align-items:center;gap:.3rem; }
+.slot-date { font-size:.8rem;color:var(--text);display:flex;align-items:center;gap:.35rem; }
+.slot-count { font-size:.78rem;color:var(--text-muted);display:flex;align-items:center;gap:.35rem; }
+.slot-notes { font-size:.75rem;color:var(--text-muted);font-style:italic;
+ display:flex;align-items:flex-start;gap:.3rem;line-height:1.4; }
+.slot-notes i { margin-top:2px;flex-shrink:0; }
+
+.slot-card-footer {
+ display:flex;align-items:center;justify-content:space-between;
+ padding:.5rem .75rem;border-top:1px solid var(--border,#e2e8f0);
+ background:var(--bg-alt,#f8fafc);
+}
+.slot-updated { font-size:.7rem;color:var(--text-muted); }
+.btn-xs { padding:.25rem .6rem;font-size:.75rem; }
+
+.slot-disclaimer {
+ font-size:.75rem;color:var(--text-muted);text-align:center;
+ margin-top:1.25rem;display:flex;align-items:center;justify-content:center;gap:.4rem;
+}
+
+/* Hide filtered groups */
+.slot-group.hidden { display:none; }
+
+/* ── Multi-date auto-generator styles ───────────────────── */
+.slot-dates-list {
+ display:flex;flex-direction:column;gap:3px;margin:2px 0;
+}
+.slot-dates-label {
+ font-size:.72rem;font-weight:700;color:#065f46;
+ display:flex;align-items:center;gap:.3rem;margin-bottom:3px;
+}
+.slot-date-row {
+ display:flex;align-items:center;justify-content:space-between;
+ gap:.4rem;padding:4px 8px;border-radius:6px;
+ background:#f0fdf4;border:1px solid #bbf7d0;font-size:.75rem;
+}
+.slot-date-row--first {
+ background:#dcfce7;border-color:#86efac;font-weight:600;
+}
+.slot-date-val {
+ color:#166534;display:flex;align-items:center;gap:.35rem;
+}
+.slot-date-day {
+ font-size:.65rem;color:#4ade80;font-weight:400;
+ background:#166534;color:#fff;padding:1px 5px;border-radius:4px;
+}
+.slot-date-count {
+ font-size:.72rem;font-weight:600;color:#065f46;
+ background:#bbf7d0;padding:1px 7px;border-radius:20px;white-space:nowrap;
+}
+
+
+
+(function(){
+ // ── Filter tabs ─────────────────────────────────────────
+ const tabs = document.querySelectorAll('.slot-tab');
+ const groups = document.querySelectorAll('.slot-group');
+
+ tabs.forEach(tab => {
+ tab.addEventListener('click', function() {
+ tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+ this.classList.add('active');
+ this.setAttribute('aria-selected','true');
+ const filter = this.dataset.filter;
+ groups.forEach(g => {
+ g.classList.toggle('hidden', filter !== 'all' && g.dataset.group !== filter);
+ });
+ });
+ });
+
+ // ── Auto-refresh countdown ──────────────────────────────
+ let secs = 60;
+ const countEl = document.getElementById('slotCountdown');
+ const timer = setInterval(() => {
+ secs--;
+ if (countEl) countEl.textContent = secs;
+ if (secs {
+ clearInterval(timer); location.reload();
+ });
+})();
+
+
+
+
+ 
+ 
+ 
+ See an Open Slot? Let Us Book It For You
+
+ Our team monitors slots 24/7 and can book the moment one appears. Don't miss it.
+
+ 
+
+ 
+ 
+ 
+ Book Free Consultation
+ 
+ 
+ WhatsApp Now
+ 
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+ Early Visa Slots
+ US Visa Appointment Booking | Book Your US Visa Slot Fast
+
+ We assist applicants in getting the earliest available visa appointment slots. We are not affiliated with any embassy or consulate.
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ Quick Links
+
+ 
+ Home
+
+ Blog & Updates
+
+ Shop: Guides & Consultations
+ Free Visa Checklists & Interview Q&A
+
+ Telegram Slot Alerts
+
+ Contact Us
+
+ Privacy Policy
+
+ Disclaimer
+
+ Sitemap
+
+ 
+ 
+
+ 
+ 
+ Our Services
+
+ 
+ 
+ US Visa Appointment 
+
+ 
+ US Visa (DS 160 Application Filling) Assistance 
+
+ 
+ UK Visa 
+
+ 
+ Canada Visa 
+
+ 
+ Schengen Visa 
+
+ 
+ 
+
+ 
+ 
+ Contact Us
+
+ 
+ +919219540635
+
+ WhatsApp Us
+
+ team@earlyvisaslots.in
+
+ 112 Jaitpur, Badarpur, New Delhi, India
+
+
+ 
+ 
+
+ 
+
+ 
+ Popular Visa Appointment Pages
+
+ 
+ US Visa Slot Availability
+
+ US Visa Appointment
+
+ How to Book a U.S. Visa Appointment from Australia.
+
+ US Visa Appointments in New Delhi
+
+ US Visa Appointments in Mumbai
+
+ US Visa Appointments in Chennai
+
+ US Visa Appointments in Hyderabad
+
+ US Visa Appointments in Kolkata
+
+ Schengen Visa Appointments in India
+
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ © 2026 Early Visa Slots. All rights reserved.
+
+ Not affiliated with any embassy, consulate, or government agency.
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+
+
+ 
+ 
+
+ 
+ Get a Free Callback
+
+ 
+ 
+ 
+ 
+
+ 
+ Start with your number — it takes 5 seconds. We will contact you within 30 minutes.
+
+ 
+ 
+ 1Contact
+
+ 
+
+ 2About you
+
+ 
+
+ 3Your visa
+
+
+
+
+
+
+
+
+
+ 
+ Your Phone / WhatsApp Number *
+
+ 
+ 
+
+ ⚡
+ Takes 5 seconds — we save your number first so we can call you back fast.
+ 
+
+ 
+ 
+ 
+ I agree to the Privacy Policy and allow Early Visa Slots to use my details to contact me about my visa appointment.
+
+ 
+ 
+
+
+
+
+.consent-group .consent-label{
+ display:flex; align-items:flex-start; gap:.6rem;
+ font-size:.82rem; font-weight:400; line-height:1.5;
+ color:var(--text); cursor:pointer; margin:0;
+}
+.form-group.consent-group .consent-label input[type=checkbox]{
+ -webkit-appearance:checkbox; appearance:auto;
+ width:18px; height:18px; min-width:18px; flex:0 0 18px;
+ margin:.15rem 0 0; padding:0;
+ border:0; border-radius:0; box-shadow:none; background:none;
+ accent-color:var(--primary); cursor:pointer;
+}
+.consent-group .consent-label span{ font-weight:400; }
+.consent-group .consent-label a{ font-weight:700; }
+.consent-error{ margin-top:.3rem; }
+
+
+/* Runs before the site's own form handlers (capture phase on document): stop the submit if consent is not ticked. */
+document.addEventListener('submit', function (e) {
+ var f = e.target, box = f && f.querySelector && f.querySelector('input[data-consent][required]');
+ if (!box || box.checked) return;
+ e.preventDefault(); e.stopImmediatePropagation();
+ var err = box.closest('.consent-group').querySelector('.consent-error');
+ if (err) err.textContent = 'Please tick this box so we can contact you.';
+ box.focus();
+}, true);
+document.addEventListener('change', function (e) {
+ if (e.target.matches && e.target.matches('input[data-consent]') && e.target.checked) {
+ var err = e.target.closest('.consent-group').querySelector('.consent-error'); if (err) err.textContent = '';
+ }
+});
+
+ Leave this field empty
+
+ 
+
+
+ 
+ Continue 
+
+ Saving…
+
+ 
+
+
+
+
+
+ Number saved — our team can already reach you. Two quick things more:
+
+ 
+ Full Name *
+
+ 
+ 
+
+ 
+
+ 
+ Email (optional)
+
+ 
+ 
+
+ 
+
+ 
+ ←
+
+ 
+ Continue 
+
+ Saving…
+
+ 
+ 
+
+
+
+
+
+
+ 
+ Visa Category *
+
+ B1/B2Visitor
+
+ F1/F2Student
+
+ H1B/H4Work
+
+ L1/L2Transfer
+
+ OtherSpecify below
+
+ 
+
+ 
+ 
+ Specify your visa type *
+
+ 
+ 
+
+ 
+
+ 
+ Applying from (country) *
+
+ 
+ 
+ ✈
+ USA 🇺🇸
+
+ 
+
+ 
+ 
+
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ Thank you! We'll contact you shortly.
+
+ Our team will reach out within 30 minutes during business hours.
+
+ 
+
+ 
+
+ 
+
+
+ 
+ ←
+
+ 
+ Submit & Open WhatsApp
+
+ Sending…
+
+ 
+ 
+
+
+
+
+
+ 
+ Your info is 100% secure & never shared.
+
+
+ 
+ 
+
+ 
+
+
+
+
+
+
+ 
+ 
+ Book Free Consultation
+ 
+ 
+ 
+ Call
+ 
+
+
+
+(function(){var l=0,u="https://challenges.cloudflare.com/turnstile/v0/api.js";function go(){if(l)return;l=1;var s=document.createElement("script");s.src=u;s.async=true;s.defer=true;s.onload=function(){setTimeout(function(){if(!window.turnstile)return;document.querySelectorAll(".cf-turnstile").forEach(function(el){if(el.childElementCount)return;try{window.turnstile.render(el,{sitekey:el.getAttribute("data-sitekey"),action:el.getAttribute("data-action"),theme:"auto",size:el.getAttribute("data-size")||"flexible",appearance:el.getAttribute("data-appearance")||"always",retry:"auto","refresh-expired":"auto"});}catch(e){}});},900);};document.head.appendChild(s);}var els=document.querySelectorAll(".cf-turnstile");if("IntersectionObserver" in window&&els.length){var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){io.disconnect();go();}});},{rootMargin:"300px"});els.forEach(function(el){io.observe(el);});}else{addEventListener("load",go);}["pointerdown","keydown","touchstart","focusin"].forEach(function(e){addEventListener(e,go,{once:true,passive:true});});})();
+
+
+
+
