@@ -5,7 +5,7 @@ Reads public third-party reports, keeps state in state.json, and sends a
 Telegram message only for a fresh, new, qualifying report. It never touches
 the official visa portal and never books anything.
 """
-import html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import html, json, os, re, socket, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone, date
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -20,6 +20,11 @@ CITIES = {"hyderabad": "Hyderabad", "chennai": "Chennai", "mumbai": "Mumbai",
 MON = {m: i + 1 for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
 MONRE = r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*"
+
+# GitHub's runners have no IPv6 route; a host that also publishes an IPv6 address can
+# fail with "Network is unreachable". Always connect over IPv4.
+_getaddrinfo = socket.getaddrinfo
+socket.getaddrinfo = lambda host, port, family=0, *a, **k: _getaddrinfo(host, port, socket.AF_INET, *a, **k)
 
 
 def fetch(url):
