@@ -1,9 +1,8 @@
 {
  "health": {
   "earlyvisaslots": {
-   "ok": true,
-   "rows": 18,
-   "timed": 18
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "ok": false
   },
   "slotwatch_tg": {
    "ok": true,
