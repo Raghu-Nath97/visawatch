@@ -1,7 +1,7 @@
 {
  "health": {
   "earlyvisaslots": {
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "error": "URLError: <urlopen error timed out>",
    "ok": false
   },
   "slotwatch_tg": {
