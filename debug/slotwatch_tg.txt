@@ -1,0 +1,1314 @@
+
+
+ 
+ 
+ SlotWatch | US Visa Alerts – Telegram
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement&&document.documentElement.classList&&document.documentElement.classList.add('theme_dark');
+ 
+
+
+
+
+ 
+ 
+ 
+ TBaseUrl='/';
+ .user-color-12 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #3391d4 0px, #3391d4 5px, #7dd3f0 5px, #7dd3f0 10px);
+ --user-accent-color: #3391d4;
+ --user-background: #3391d41f;
+ } .user-color-10 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #27a910 0px, #27a910 5px, #a7dc57 5px, #a7dc57 10px);
+ --user-accent-color: #27a910;
+ --user-background: #27a9101f;
+ } .user-color-8 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #e0802b 0px, #e0802b 5px, #fac534 5px, #fac534 10px);
+ --user-accent-color: #e0802b;
+ --user-background: #e0802b1f;
+ } .user-color-7 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #e15052 0px, #e15052 5px, #f9ae63 5px, #f9ae63 10px);
+ --user-accent-color: #e15052;
+ --user-background: #e150521f;
+ } .user-color-9 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #a05ff3 0px, #a05ff3 5px, #f48fff 5px, #f48fff 10px);
+ --user-accent-color: #a05ff3;
+ --user-background: #a05ff31f;
+ } .user-color-11 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #27acce 0px, #27acce 5px, #82e8d6 5px, #82e8d6 10px);
+ --user-accent-color: #27acce;
+ --user-background: #27acce1f;
+ } .user-color-13 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #dd4371 0px, #dd4371 5px, #ffbe9f 5px, #ffbe9f 10px);
+ --user-accent-color: #dd4371;
+ --user-background: #dd43711f;
+ } .user-color-14 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #247bed 0px, #247bed 5px, #f04856 5px, #f04856 10px, #ffffff 10px, #ffffff 15px);
+ --user-accent-color: #247bed;
+ --user-background: #247bed1f;
+ } .user-color-15 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #d67722 0px, #d67722 5px, #1ea011 5px, #1ea011 10px, #ffffff 10px, #ffffff 15px);
+ --user-accent-color: #d67722;
+ --user-background: #d677221f;
+ } .user-color-16 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #179e42 0px, #179e42 5px, #e84a3f 5px, #e84a3f 10px, #ffffff 10px, #ffffff 15px);
+ --user-accent-color: #179e42;
+ --user-background: #179e421f;
+ } .user-color-17 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #2894af 0px, #2894af 5px, #6fc456 5px, #6fc456 10px, #ffffff 10px, #ffffff 15px);
+ --user-accent-color: #2894af;
+ --user-background: #2894af1f;
+ } .user-color-18 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #0c9ab3 0px, #0c9ab3 5px, #ffad95 5px, #ffad95 10px, #ffe6b5 10px, #ffe6b5 15px);
+ --user-accent-color: #0c9ab3;
+ --user-background: #0c9ab31f;
+ } .user-color-19 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #7757d6 0px, #7757d6 5px, #f79610 5px, #f79610 10px, #ffde8e 10px, #ffde8e 15px);
+ --user-accent-color: #7757d6;
+ --user-background: #7757d61f;
+ } .user-color-20 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #1585cf 0px, #1585cf 5px, #f2ab1d 5px, #f2ab1d 10px, #ffffff 10px, #ffffff 15px);
+ --user-accent-color: #1585cf;
+ --user-background: #1585cf1f;
+ } body.dark .user-color-12, html.theme_dark .user-color-12 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #52bfff 0px, #52bfff 5px, #0b5494 5px, #0b5494 10px);
+ --user-accent-color: #52bfff;
+ --user-background: #52bfff1f;
+ } body.dark .user-color-10, html.theme_dark .user-color-10 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #a7eb6e 0px, #a7eb6e 5px, #167e2d 5px, #167e2d 10px);
+ --user-accent-color: #a7eb6e;
+ --user-background: #a7eb6e1f;
+ } body.dark .user-color-8, html.theme_dark .user-color-8 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #ecb04e 0px, #ecb04e 5px, #c35714 5px, #c35714 10px);
+ --user-accent-color: #ecb04e;
+ --user-background: #ecb04e1f;
+ } body.dark .user-color-7, html.theme_dark .user-color-7 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #ff9380 0px, #ff9380 5px, #992f37 5px, #992f37 10px);
+ --user-accent-color: #ff9380;
+ --user-background: #ff93801f;
+ } body.dark .user-color-9, html.theme_dark .user-color-9 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #c697ff 0px, #c697ff 5px, #5e31c8 5px, #5e31c8 10px);
+ --user-accent-color: #c697ff;
+ --user-background: #c697ff1f;
+ } body.dark .user-color-11, html.theme_dark .user-color-11 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #40d8d0 0px, #40d8d0 5px, #045c7f 5px, #045c7f 10px);
+ --user-accent-color: #40d8d0;
+ --user-background: #40d8d01f;
+ } body.dark .user-color-13, html.theme_dark .user-color-13 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #ff86a6 0px, #ff86a6 5px, #8e366e 5px, #8e366e 10px);
+ --user-accent-color: #ff86a6;
+ --user-background: #ff86a61f;
+ } body.dark .user-color-14, html.theme_dark .user-color-14 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #3fa2fe 0px, #3fa2fe 5px, #e5424f 5px, #e5424f 10px, #ffffff 10px, #ffffff 15px);
+ --user-accent-color: #3fa2fe;
+ --user-background: #3fa2fe1f;
+ } body.dark .user-color-15, html.theme_dark .user-color-15 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #ff905e 0px, #ff905e 5px, #32a527 5px, #32a527 10px, #ffffff 10px, #ffffff 15px);
+ --user-accent-color: #ff905e;
+ --user-background: #ff905e1f;
+ } body.dark .user-color-16, html.theme_dark .user-color-16 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #66d364 0px, #66d364 5px, #d5444f 5px, #d5444f 10px, #ffffff 10px, #ffffff 15px);
+ --user-accent-color: #66d364;
+ --user-background: #66d3641f;
+ } body.dark .user-color-17, html.theme_dark .user-color-17 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #22bce2 0px, #22bce2 5px, #3da240 5px, #3da240 10px, #ffffff 10px, #ffffff 15px);
+ --user-accent-color: #22bce2;
+ --user-background: #22bce21f;
+ } body.dark .user-color-18, html.theme_dark .user-color-18 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #22bce2 0px, #22bce2 5px, #ff9778 5px, #ff9778 10px, #ffda6b 10px, #ffda6b 15px);
+ --user-accent-color: #22bce2;
+ --user-background: #22bce21f;
+ } body.dark .user-color-19, html.theme_dark .user-color-19 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #9791ff 0px, #9791ff 5px, #f2731d 5px, #f2731d 10px, #ffdb59 10px, #ffdb59 15px);
+ --user-accent-color: #9791ff;
+ --user-background: #9791ff1f;
+ } body.dark .user-color-20, html.theme_dark .user-color-20 {
+ --user-line-gradient: repeating-linear-gradient(-45deg, #3da6eb 0px, #3da6eb 5px, #eea51d 5px, #eea51d 10px, #ffffff 10px, #ffffff 15px);
+ --user-accent-color: #3da6eb;
+ --user-background: #3da6eb1f;
+ }.user-color-6, .user-color-4, .user-color-2, .user-color-0, .user-color-1, .user-color-3, .user-color-5, .user-color-default {
+ --user-accent-color: var(--accent-color);
+ --user-accent-background: var(--accent-background);
+ --user-line-gradient: linear-gradient(45deg, var(--accent-color), var(--accent-color));
+ }
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+ 
+
+ 
+
+ @slotwatch
+
+ 
+
+ 762
+ subscribers
+
+2
+ links
+
+
+
+ US visa appointment availability updates for applicants in India. Follow updates for Mumbai, Delhi, Chennai, Hyderabad and Kolkata. B1/B2, F1, H1B and H4 appointment information. Stay informed and plan ahead. Independent assistance by AppointVisa
+
+ 
+ Download Telegram
+ 
+ 
+ 
+ About
+
+ 
+
+ 
+ Blog
+
+ 
+
+ 
+ Apps
+
+ 
+
+ 
+ Platform
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ Join
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+ 
+
+ 
+
+ 762 subscribers
+
+ 
+ 
+
+ 
+
+
+
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🚨 NEW DELHI · B1/B2 · OFC — 14 Oct 2027
+━━━━━━━━━━━━━━━━
+📅 1 open date
+Oct 2027: 14
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+🕒 Seen: 21 Dec, 12:02 pm IST
+⚡ Slots go fast. AppointVisa can book it for you.
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+⏳ Free channel: alerts here come 4 min after pass holders and cover every city. A pass sends only your city and dates, first, in a private chat.
+━━━━━━━━━━━━━━━━
+Source: AppointVisa team's manual availability checks — not official US Embassy data.
+
+
+ 
+ 
+ 107
+ views
+06:32
+
+ 
+
+
+
+ 
+
+ ⚡ Book New Delhi with AppointVisa
+
+🚀 Get alerts first
+🔍 Live dates
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+👥 Join the SlotWatch community
+━━━━━━━━━━━━━━━━
+Our Telegram group is where applicants share what they're seeing, ask questions and win free alert passes in our weekly giveaway.
+
+Jump in, it's free.
+
+💎 Get every opening for your dates first, in a private chat with the bot, with an alert pass.
+
+
+ 
+ 
+ 101
+ views
+06:57
+
+ 
+
+
+
+ 
+
+ 👥 Join the group
+
+🚀 Get openings first
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🤝 Tired of refreshing the portal?
+━━━━━━━━━━━━━━━━
+AppointVisa's concierge team can watch for a date that suits you and book it on the official portal for you, at Mumbai, New Delhi, Chennai, Kolkata or Hyderabad.
+
+Tell us your dates and we'll take it from there.
+
+💎 Get every opening for your dates first, in a private chat with the bot, with an alert pass.
+
+
+ 
+ 
+ 99
+ views
+07:57
+
+ 
+
+
+
+ 
+
+ ⚡ Let AppointVisa book it
+
+ℹ️ How it works
+
+🚀 Get openings first
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🎓 F1 student visa season
+━━━━━━━━━━━━━━━━
+Student visa season is here and F1 slots are moving fast. Set your posts and date window so you only hear about dates that work for your intake.
+
+Prefer someone else to handle it? AppointVisa can book for you.
+
+💎 Get every opening for your dates first, in a private chat with the bot, with an alert pass.
+
+
+ 
+ 
+ 91
+ views
+08:57
+
+ 
+
+
+
+ 
+
+ 🎓 F1 openings
+
+⚙️ Set my dates
+
+⚡ Let AppointVisa book it
+
+🚀 Get openings first
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🚑 Need to travel urgently?
+━━━━━━━━━━━━━━━━
+Medical emergency, funeral or urgent business? There's an official expedited appointment request, and AppointVisa can help you prepare it and book the earliest regular date in the meantime.
+
+💎 Get every opening for your dates first, in a private chat with the bot, with an alert pass.
+
+
+ 
+ 
+ 90
+ views
+09:57
+
+ 
+
+
+
+ 
+
+ 🚑 Talk to AppointVisa
+
+🚀 Get openings first
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+👥 Join the SlotWatch community
+━━━━━━━━━━━━━━━━
+Our Telegram group is where applicants share what they're seeing, ask questions and win free alert passes in our weekly giveaway.
+
+Jump in, it's free.
+
+💎 Get every opening for your dates first, in a private chat with the bot, with an alert pass.
+
+
+ 
+ 
+ 92
+ views
+10:57
+
+ 
+
+
+
+ 
+
+ 👥 Join the group
+
+🚀 Get openings first
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🚨 NEW DELHI · B1/B2 · OFC — 4 Feb 2027
+━━━━━━━━━━━━━━━━
+📅 2 open dates
+Feb 2027: 4
+Jul 2027: 20
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+🕒 Seen: 21 Dec, 5:01 pm IST
+⚡ Slots go fast. AppointVisa can book it for you.
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+⏳ Free channel: alerts here come 4 min after pass holders and cover every city. A pass sends only your city and dates, first, in a private chat.
+━━━━━━━━━━━━━━━━
+Source: AppointVisa team's manual availability checks — not official US Embassy data.
+
+
+ 
+ 
+ 86
+ views
+11:31
+
+ 
+
+
+
+ 
+
+ ⚡ Book New Delhi with AppointVisa
+
+🚀 Get alerts first
+🔍 Live dates
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🤝 Tired of refreshing the portal?
+━━━━━━━━━━━━━━━━
+AppointVisa's concierge team can watch for a date that suits you and book it on the official portal for you, at Mumbai, New Delhi, Chennai, Kolkata or Hyderabad.
+
+Tell us your dates and we'll take it from there.
+
+💎 Get every opening for your dates first, in a private chat with the bot, with an alert pass.
+
+
+ 
+ 
+ 78
+ views
+11:57
+
+ 
+
+
+
+ 
+
+ ⚡ Let AppointVisa book it
+
+ℹ️ How it works
+
+🚀 Get openings first
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🚨 NEW DELHI · B1/B2 · OFC — 27 Dec 2026
+━━━━━━━━━━━━━━━━
+📅 1 open date
+Dec 2026: 27
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+🕒 Seen: 21 Dec, 6:01 pm IST
+⚡ Slots go fast. AppointVisa can book it for you.
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+⏳ Free channel: alerts here come 4 min after pass holders and cover every city. A pass sends only your city and dates, first, in a private chat.
+━━━━━━━━━━━━━━━━
+Source: AppointVisa team's manual availability checks — not official US Embassy data.
+
+
+ 
+ 
+ 83
+ views
+12:31
+
+ 
+
+
+
+ 
+
+ ⚡ Book New Delhi with AppointVisa
+
+🚀 Get alerts first
+🔍 Live dates
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🚨 HYDERABAD · B1/B2 · OFC — 30 Sept 2027
+━━━━━━━━━━━━━━━━
+📅 2 open dates
+Sept 2027: 30
+Oct 2027: 26
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+🕒 Seen: 21 Dec, 6:01 pm IST
+⚡ Slots go fast. AppointVisa can book it for you.
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+⏳ Free channel: alerts here come 4 min after pass holders and cover every city. A pass sends only your city and dates, first, in a private chat.
+━━━━━━━━━━━━━━━━
+Source: AppointVisa team's manual availability checks — not official US Embassy data.
+
+
+ 
+ 
+ 83
+ views
+12:32
+
+ 
+
+
+
+ 
+
+ ⚡ Book Hyderabad with AppointVisa
+
+🚀 Get alerts first
+🔍 Live dates
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🎁 Weekly giveaway: win a 7-day alert pass
+━━━━━━━━━━━━━━━━
+🎁 What you can win: a free 7-day SlotWatch alert pass. Every opening that matches your posts, visa type and dates comes to you on its own, before free users see it.
+
+How to enter (30 seconds)
+1️⃣ Tap 🎁 Participate below
+2️⃣ If the bot opens, press Start (that's how we tell the winner)
+3️⃣ Join our group and channel if you haven't, and stay in them
+
+How the winner is picked
+🏁 Draw: Sun, 27 Dec, 8:00 pm IST. One person, picked at random from everyone who entered and is still in the group. The pass is switched on automatically and the bot messages the winner.
+
+Good luck!
+
+
+ 
+ 
+ 84
+ views
+12:36
+
+ 
+
+
+
+ 
+
+ 🎁 Participate
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+⏰ Last call for this week's giveaway
+━━━━━━━━━━━━━━━━
+The draw for the free 7-day alert pass is at Sun, 27 Dec, 8:00 pm IST.
+
+Haven't entered yet? Tap 🎁 Participate below. It takes a few seconds. You need to still be in the group at the draw.
+
+
+ 
+ 
+ 85
+ views
+12:47
+
+ 
+
+
+
+ 
+
+ 🎁 Participate
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🎓 F1 student visa season
+━━━━━━━━━━━━━━━━
+Student visa season is here and F1 slots are moving fast. Set your posts and date window so you only hear about dates that work for your intake.
+
+Prefer someone else to handle it? AppointVisa can book for you.
+
+💎 Get every opening for your dates first, in a private chat with the bot, with an alert pass.
+
+
+ 
+ 
+ 82
+ views
+12:57
+
+ 
+
+
+
+ 
+
+ 🎓 F1 openings
+
+⚙️ Set my dates
+
+⚡ Let AppointVisa book it
+
+🚀 Get openings first
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🚑 Need to travel urgently?
+━━━━━━━━━━━━━━━━
+Medical emergency, funeral or urgent business? There's an official expedited appointment request, and AppointVisa can help you prepare it and book the earliest regular date in the meantime.
+
+💎 Get every opening for your dates first, in a private chat with the bot, with an alert pass.
+
+
+ 
+ 
+ 72
+ views
+13:57
+
+ 
+
+
+
+ 
+
+ 🚑 Talk to AppointVisa
+
+🚀 Get openings first
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🚨 NEW DELHI · B1/B2 · OFC — 13 Oct 2027
+━━━━━━━━━━━━━━━━
+📅 2 open dates
+Oct 2027: 13
+Nov 2027: 2
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+🕒 Seen: 21 Dec, 7:33 pm IST
+⚡ Slots go fast. AppointVisa can book it for you.
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+⏳ Free channel: alerts here come 4 min after pass holders and cover every city. A pass sends only your city and dates, first, in a private chat.
+━━━━━━━━━━━━━━━━
+Source: AppointVisa team's manual availability checks — not official US Embassy data.
+
+🎁 Giveaway: win a free 7-day alert pass. Draw: Sun, 27 Dec, 8:00 pm IST.
+
+
+ 
+ 
+ 73
+ views
+14:03
+
+ 
+
+
+
+ 
+
+ ⚡ Book New Delhi with AppointVisa
+
+🚀 Get alerts first
+🔍 Live dates
+
+🎁 Join the giveaway
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+👥 Join the SlotWatch community
+━━━━━━━━━━━━━━━━
+Our Telegram group is where applicants share what they're seeing, ask questions and win free alert passes in our weekly giveaway.
+
+Jump in, it's free.
+
+💎 Get every opening for your dates first, in a private chat with the bot, with an alert pass.
+
+
+ 
+ 
+ 67
+ views
+14:57
+
+ 
+
+
+
+ 
+
+ 👥 Join the group
+
+🚀 Get openings first
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🚨 NEW DELHI · B1/B2 · OFC — 2 Nov 2027
+━━━━━━━━━━━━━━━━
+📅 1 open date
+Nov 2027: 2
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+🕒 Seen: 21 Dec, 8:31 pm IST
+⚡ Slots go fast. AppointVisa can book it for you.
+┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
+⏳ Free channel: alerts here come 4 min after pass holders and cover every city. A pass sends only your city and dates, first, in a private chat.
+━━━━━━━━━━━━━━━━
+Source: AppointVisa team's manual availability checks — not official US Embassy data.
+
+🎁 Giveaway: win a free 7-day alert pass. Draw: Sun, 27 Dec, 8:00 pm IST.
+
+
+ 
+ 
+ 76
+ views
+15:01
+
+ 
+
+
+
+ 
+
+ ⚡ Book New Delhi with AppointVisa
+
+🚀 Get alerts first
+🔍 Live dates
+
+🎁 Join the giveaway
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🤝 Tired of refreshing the portal?
+━━━━━━━━━━━━━━━━
+AppointVisa's concierge team can watch for a date that suits you and book it on the official portal for you, at Mumbai, New Delhi, Chennai, Kolkata or Hyderabad.
+
+Tell us your dates and we'll take it from there.
+
+💎 Get every opening for your dates first, in a private chat with the bot, with an alert pass.
+
+
+ 
+ 
+ 60
+ views
+15:57
+
+ 
+
+
+
+ 
+
+ ⚡ Let AppointVisa book it
+
+ℹ️ How it works
+
+🚀 Get openings first
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+⏰ Last call for this week's giveaway
+━━━━━━━━━━━━━━━━
+The draw for the free 7-day alert pass is at Sun, 27 Dec, 8:00 pm IST.
+
+Haven't entered yet? Tap 🎁 Participate below. It takes a few seconds. You need to still be in the group at the draw.
+
+
+
+ 
+ 
+ 38
+ views
+16:47
+
+ 
+
+
+
+ 
+
+ 🎁 Participate
+
+
+
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ SlotWatch | US Visa Alerts
+
+
+
+
+🎓 F1 student visa season
+━━━━━━━━━━━━━━━━
+Student visa season is here and F1 slots are moving fast. Set your posts and date window so you only hear about dates that work for your intake.
+
+Prefer someone else to handle it? AppointVisa can book for you.
+
+💎 Get every opening for your dates first, in a private chat with the bot, with an alert pass.
+
+
+ 
+ 
+ 18
+ views
+16:57
+
+ 
+
+
+
+ 
+
+ 🎓 F1 openings
+
+⚙️ Set my dates
+
+⚡ Let AppointVisa book it
+
+🚀 Get openings first
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+ 
+
+
+ 
+ 
+ TWeb.init();
+
+ 
+ 
+
+

@@ -1,0 +1,25 @@
+{
+ "health": {
+  "earlyvisaslots": {
+   "ok": true,
+   "parsed": false
+  },
+  "slotwatch_tg": {
+   "ok": true,
+   "parsed": true
+  }
+ },
+ "last_run_hour": "2026-12-21T22+05:30",
+ "seen": {
+  "New Delhi|OFC|2026-12-27": {
+   "last_obs": "2026-12-21T18:01+05:30",
+   "notified": false,
+   "seats": null
+  },
+  "New Delhi|OFC|2027-02-04": {
+   "last_obs": "2026-12-21T17:01+05:30",
+   "notified": false,
+   "seats": null
+  }
+ }
+}
