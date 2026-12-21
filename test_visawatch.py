@@ -40,22 +40,24 @@ class T(unittest.TestCase):
         self.assertEqual(got[0]["url"], "https://t.me/slotwatch/1")
 
     def test_early_parse(self):
-        ev = lambda n, d, k: ('{"@type": "Event", "name": "%s", "startDate": "%s", "endDate": "%s", "location": {"@type": "Place", "name": "x"}, '
-                              '"description": "%d slot(s) visible", "url": "u"}' % (n, d, d, k))
-        page = '<script type="application/ld+json">[' + ",".join([
-            ev("B1/B2 Visitor (OFC / Biometric) Appointment Slot \u2014 Chennai", "2027-01-09", 5),
-            ev("B1/B2 Visitor (OFC / Biometric) Appointment Slot \u2014 Vancouver", "2027-03-10", 3),
-            ev("B1/B2 Interview (Consular) Appointment Slot \u2014 Kolkata", "2027-02-17", 1),
-            ev("B1/B2 Interview (Consular) Appointment Slot \u2014 Abu Dhabi", "2027-02-05", 1),
-            ev("B1/B2 Visitor (OFC / Biometric) Appointment Slot \u2014 Hyderabad VAC", "2027-02-03", 2),
-            ev("National Visa: Student Visa Appointment Slot \u2014 Chennai", "2027-02-09", 4)]) + ']</script>'
-        page += """<div>Last checked 21 Dec, 20:20 IST (15 min ago)</div><div>Chennai ✅ Available</div><div>09 Jan 2027 Sat 5 slots</div>
-        <div>Last checked 21 Dec, 14:21 IST</div><div>Kolkata ✅ Available</div><div>17 Feb 2027 Wed 1 slot</div>"""
+        card = lambda place, o, d, dates, chk: ("<div>%s</div><div>✅ Available</div><div>%s</div><div>%s</div><div>Available Dates:</div>" % (place, o, d)
+            + "".join("<div>%s</div><div>%s</div>" % x for x in dates) + ("<div>Last checked %s</div>" % chk if chk else "") + "<a>Get Help</a>")
+        page = ("<nav>All</nav><div>B1/B2 Interview (Consular)</div><div>L1 Visa</div><div>Available</div><div>Limited</div>"
+                "<h3>B1/B2 Interview (Consular)</h3>"
+                + card("Abu Dhabi", "UAE", "United States", [("05 Feb 2027 Fri", "1 slot")], "21 Dec, 19:31 IST (3 hr ago)")
+                + card("Kolkata", "India", "United States", [("17 Feb 2027 Wed", "1 slot")], "21 Dec, 14:21 IST (8 hr ago)")
+                + "<h3>B1/B2 Visitor (OFC / Biometric)</h3>"
+                + card("Chennai", "India", "United States", [("09 Jan 2027 Sat", "5 slots"), ("03 Feb 2027 Wed", "3 slots")], "21 Dec, 20:20 IST (15 min ago)")
+                + card("Hyderabad VAC", "India", "United States", [("03 Feb 2027 Wed", "2 slots")], None)
+                + "<h3>National Visa (stay of more than 90 days): Student Visa</h3>"
+                + card("Chennai", "India", "Germany", [("20 Jan 2027 Wed", "3 slots")], "21 Dec, 20:21 IST")
+                + "<h3>L1 Visa</h3>"
+                + card("Chennai VAC", "India", "United States", [("24 Dec 2026 Thu", "9 slots")], "21 Dec, 20:21 IST"))
         got = v.parse_earlyvisaslots(page, NOW)
         self.assertEqual([(g["city"], g["kind"], g["date"], g["seats"], (g["seen"] or "")[11:16]) for g in got],
-                         [("Chennai", "OFC", "2027-01-09", 5, "20:20"), ("Kolkata", "CONSULAR", "2027-02-17", 1, "14:21"),
-                          ("Hyderabad", "OFC", "2027-02-03", 2, "")])
-        self.assertEqual([a["city"] for a in v.decide(got, {}, NOW)], ["Chennai"])   # stale + untimed stay silent
+                         [("Kolkata", "CONSULAR", "2027-02-17", 1, "14:21"), ("Chennai", "OFC", "2027-01-09", 5, "20:20"),
+                          ("Chennai", "OFC", "2027-02-03", 3, "20:20"), ("Hyderabad", "OFC", "2027-02-03", 2, "")])
+        self.assertEqual(sorted(a["date"] for a in v.decide(got, {}, NOW)), ["2027-01-09", "2027-02-03"])  # stale and untimed stay silent
 
     def test_deadline(self):
         st = {}
