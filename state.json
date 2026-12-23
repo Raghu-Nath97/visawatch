@@ -2,16 +2,16 @@
  "health": {
   "earlyvisaslots": {
    "ok": true,
-   "rows": 24,
-   "timed": 24
+   "rows": 25,
+   "timed": 25
   },
   "slotwatch_tg": {
    "ok": true,
-   "rows": 33,
-   "timed": 33
+   "rows": 23,
+   "timed": 23
   }
  },
- "last_run_hour": "2026-12-23T15+05:30",
+ "last_run_hour": "2026-12-23T22+05:30",
  "seen": {
   "Chennai|OFC|2027-01-09": {
    "last_obs": "2026-12-21T14:43+05:30",
@@ -183,6 +183,11 @@
    "notified": false,
    "seats": 1
   },
+  "Kolkata|OFC|2027-01-08": {
+   "last_obs": "2026-12-23T16:00+05:30",
+   "notified": false,
+   "seats": 5
+  },
   "Kolkata|OFC|2027-01-09": {
    "last_obs": "2026-12-21T15:24+05:30",
    "notified": false,
@@ -199,9 +204,9 @@
    "seats": 1
   },
   "Kolkata|OFC|2027-01-29": {
-   "last_obs": "2026-12-21T15:24+05:30",
+   "last_obs": "2026-12-23T16:00+05:30",
    "notified": false,
-   "seats": 1
+   "seats": 3
   },
   "Kolkata|OFC|2027-02-02": {
    "last_obs": "2026-12-22T20:00+05:30",
@@ -212,6 +217,16 @@
    "last_obs": "2026-12-22T00:00+05:30",
    "notified": false,
    "seats": 1
+  },
+  "Kolkata|OFC|2027-02-06": {
+   "last_obs": "2026-12-23T16:00+05:30",
+   "notified": false,
+   "seats": 4
+  },
+  "Kolkata|OFC|2027-02-08": {
+   "last_obs": "2026-12-23T16:00+05:30",
+   "notified": false,
+   "seats": 3
   },
   "Kolkata|OFC|2027-02-17": {
    "last_obs": "2026-12-22T20:00+05:30",
@@ -294,7 +309,7 @@
    "seats": 2
   },
   "New Delhi|OFC|2027-02-04": {
-   "last_obs": "2026-12-23T11:32+05:30",
+   "last_obs": "2026-12-23T21:32+05:30",
    "notified": false,
    "seats": null
   },
