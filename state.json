@@ -1,5 +1,5 @@
 {
- "alerts_sent": 1,
+ "alerts_sent": 2,
  "health": {
   "earlyvisaslots": {
    "ok": true,
@@ -8,11 +8,11 @@
   },
   "slotwatch_tg": {
    "ok": true,
-   "rows": 11,
-   "timed": 11
+   "rows": 17,
+   "timed": 17
   }
  },
- "last_run_hour": "2026-12-24T14+05:30",
+ "last_run_hour": "2026-12-24T21+05:30",
  "seen": {
   "Chennai|OFC|2027-01-09": {
    "last_obs": "2026-12-21T14:43+05:30",
@@ -99,10 +99,15 @@
    "notified": false,
    "seats": 2
   },
-  "Hyderabad|OFC|2027-01-14": {
-   "last_obs": "2026-12-22T10:43+05:30",
+  "Hyderabad|OFC|2027-01-13": {
+   "last_obs": "2026-12-24T19:31+05:30",
    "notified": false,
-   "seats": 1
+   "seats": null
+  },
+  "Hyderabad|OFC|2027-01-14": {
+   "last_obs": "2026-12-24T18:31+05:30",
+   "notified": false,
+   "seats": null
   },
   "Hyderabad|OFC|2027-01-15": {
    "last_obs": "2026-12-24T02:44+05:30",
@@ -384,6 +389,16 @@
    "notified": false,
    "seats": null
   },
+  "New Delhi|OFC|2027-01-14": {
+   "last_obs": "2026-12-24T15:23+05:30",
+   "notified": false,
+   "seats": null
+  },
+  "New Delhi|OFC|2027-01-15": {
+   "last_obs": "2026-12-24T15:23+05:30",
+   "notified": false,
+   "seats": null
+  },
   "New Delhi|OFC|2027-01-29": {
    "last_obs": "2026-12-22T10:43+05:30",
    "notified": false,
@@ -395,13 +410,13 @@
    "seats": 1
   },
   "New Delhi|OFC|2027-02-03": {
-   "last_obs": "2026-12-24T10:32+05:30",
-   "notified": false,
+   "last_obs": "2026-12-24T21:01+05:30",
+   "notified": true,
    "seats": null
   },
   "New Delhi|OFC|2027-02-04": {
-   "last_obs": "2026-12-24T11:32+05:30",
-   "notified": false,
+   "last_obs": "2026-12-24T21:01+05:30",
+   "notified": true,
    "seats": null
   },
   "New Delhi|OFC|2027-02-06": {
