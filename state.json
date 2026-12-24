@@ -8,11 +8,11 @@
   },
   "slotwatch_tg": {
    "ok": true,
-   "rows": 30,
-   "timed": 30
+   "rows": 38,
+   "timed": 38
   }
  },
- "last_run_hour": "2026-12-24T03+05:30",
+ "last_run_hour": "2026-12-24T07+05:30",
  "seen": {
   "Chennai|OFC|2027-01-09": {
    "last_obs": "2026-12-21T14:43+05:30",
@@ -126,6 +126,11 @@
   },
   "Hyderabad|OFC|2027-01-23": {
    "last_obs": "2026-12-22T11:24+05:30",
+   "notified": false,
+   "seats": 1
+  },
+  "Hyderabad|OFC|2027-01-25": {
+   "last_obs": "2026-12-24T03:24+05:30",
    "notified": false,
    "seats": 1
   },
