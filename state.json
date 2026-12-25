@@ -8,11 +8,11 @@
   },
   "slotwatch_tg": {
    "ok": true,
-   "rows": 15,
-   "timed": 15
+   "rows": 27,
+   "timed": 27
   }
  },
- "last_run_hour": "2026-12-25T02+05:30",
+ "last_run_hour": "2026-12-25T06+05:30",
  "seen": {
   "Chennai|OFC|2027-01-05": {
    "last_obs": "2026-12-24T22:44+05:30",
@@ -445,12 +445,12 @@
    "seats": 1
   },
   "New Delhi|OFC|2027-02-03": {
-   "last_obs": "2026-12-25T00:01+05:30",
+   "last_obs": "2026-12-25T04:31+05:30",
    "notified": true,
    "seats": null
   },
   "New Delhi|OFC|2027-02-04": {
-   "last_obs": "2026-12-24T23:03+05:30",
+   "last_obs": "2026-12-25T05:31+05:30",
    "notified": true,
    "seats": null
   },
@@ -485,9 +485,9 @@
    "seats": 3
   },
   "New Delhi|OFC|2027-02-25": {
-   "last_obs": "2026-12-24T02:44+05:30",
+   "last_obs": "2026-12-25T02:31+05:30",
    "notified": false,
-   "seats": 1
+   "seats": null
   },
   "New Delhi|OFC|2027-02-27": {
    "last_obs": "2026-12-24T22:44+05:30",
