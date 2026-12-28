@@ -8,11 +8,11 @@
   },
   "slotwatch_tg": {
    "ok": true,
-   "rows": 9,
-   "timed": 9
+   "rows": 5,
+   "timed": 5
   }
  },
- "last_run_hour": "2026-12-28T08+05:30",
+ "last_run_hour": "2026-12-28T15+05:30",
  "seen": {
   "Chennai|OFC|2027-01-05": {
    "last_obs": "2026-12-24T22:44+05:30",
@@ -425,7 +425,7 @@
    "seats": 3
   },
   "Kolkata|OFC|2027-02-11": {
-   "last_obs": "2026-12-26T11:01+05:30",
+   "last_obs": "2026-12-28T12:25+05:30",
    "notified": false,
    "seats": null
   },
@@ -435,7 +435,7 @@
    "seats": 3
   },
   "Kolkata|OFC|2027-02-18": {
-   "last_obs": "2026-12-26T11:01+05:30",
+   "last_obs": "2026-12-28T12:25+05:30",
    "notified": false,
    "seats": null
   },
