@@ -8,11 +8,11 @@
   },
   "slotwatch_tg": {
    "ok": true,
-   "rows": 15,
-   "timed": 15
+   "rows": 12,
+   "timed": 12
   }
  },
- "last_run_hour": "2027-01-01T03+05:30",
+ "last_run_hour": "2027-01-01T08+05:30",
  "seen": {
   "Chennai|OFC|2027-01-03": {
    "last_obs": "2026-12-31T13:01+05:30",
@@ -605,7 +605,7 @@
    "seats": 1
   },
   "Mumbai|OFC|2027-01-20": {
-   "last_obs": "2027-01-01T00:31+05:30",
+   "last_obs": "2027-01-01T06:01+05:30",
    "notified": true,
    "seats": null
   },
