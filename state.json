@@ -3,16 +3,16 @@
  "health": {
   "earlyvisaslots": {
    "ok": true,
-   "rows": 14,
-   "timed": 14
+   "rows": 13,
+   "timed": 13
   },
   "slotwatch_tg": {
    "ok": true,
-   "rows": 30,
-   "timed": 30
+   "rows": 24,
+   "timed": 24
   }
  },
- "last_run_hour": "2027-01-02T10+05:30",
+ "last_run_hour": "2027-01-02T17+05:30",
  "seen": {
   "Chennai|OFC|2027-01-03": {
    "last_obs": "2026-12-31T13:01+05:30",
@@ -489,6 +489,11 @@
    "notified": false,
    "seats": 5
   },
+  "Kolkata|OFC|2027-01-18": {
+   "last_obs": "2027-01-02T16:01+05:30",
+   "notified": false,
+   "seats": 4
+  },
   "Kolkata|OFC|2027-01-19": {
    "last_obs": "2026-12-21T15:24+05:30",
    "notified": false,
@@ -580,9 +585,9 @@
    "seats": 5
   },
   "Kolkata|OFC|2027-02-17": {
-   "last_obs": "2027-01-02T05:01+05:30",
+   "last_obs": "2027-01-02T16:01+05:30",
    "notified": true,
-   "seats": null
+   "seats": 3
   },
   "Kolkata|OFC|2027-02-18": {
    "last_obs": "2026-12-28T12:25+05:30",
